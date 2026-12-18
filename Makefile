@@ -6,8 +6,8 @@ DOCKER_RELEASE          ?= development
 DOCKER_REG_NAME         ?= "docker.onedata.org"
 DOCKER_REG_USER         ?= ""
 DOCKER_REG_PASSWORD     ?= ""
-PROD_RELEASE_BASE_IMAGE ?= "onedata/onezone-common:2202-2"
-DEV_RELEASE_BASE_IMAGE  ?= "onedata/onezone-dev-common:2202-2"
+PROD_RELEASE_BASE_IMAGE ?= "onedata/onezone-common:26-1"
+DEV_RELEASE_BASE_IMAGE  ?= "onedata/onezone-dev-common:26-1"
 HTTP_PROXY              ?= "http://proxy.devel.onedata.org:3128"
 RETRIES                 ?= 0
 RETRY_SLEEP             ?= 300
@@ -34,7 +34,7 @@ OZ_WORKER_VERSION       := $(shell echo ${OZ_WORKER_VERSION} | tr - .)
 OZ_PANEL_VERSION        := $(shell echo ${OZ_PANEL_VERSION} | tr - .)
 
 ONEZONE_BUILD           ?= 1
-PKG_BUILDER_VERSION     ?= 2202-1
+PKG_BUILDER_VERSION     ?= 26-1
 
 .PHONY: docker docker-dev package.tar.gz
 
